@@ -1,4 +1,8 @@
 Hello world
 toi đang hoc git
 toi đang hoc git bang video.
+<<<<<<< HEAD
 sua confict
+=======
+trường hợp confict 
+>>>>>>> 58c6111f392c3f4e4d294a55120abaad9edf198a
